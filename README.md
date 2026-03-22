@@ -6,7 +6,6 @@ PDFs are available in this repository.
 
 - B.S. Mathematics–Computer Science, UC San Diego
 - International Baccalaureate (IB) Diploma
-- IELTS Academic
 
 ### 💻 Software Development
 
